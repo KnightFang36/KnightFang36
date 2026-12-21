@@ -1,5 +1,3 @@
-![Copper and teal circuit traces on a graphite board](assets/profile-cover.webp)
-
 # Manas Roy
 
 **Full-stack developer and B.Tech student at IIIT Kottayam**
