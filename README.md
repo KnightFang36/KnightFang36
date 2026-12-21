@@ -4,30 +4,7 @@
 
 I build web applications and APIs and explore machine learning, cybersecurity, and network protocols.
 
-[Selected projects](#selected-projects) · [Toolbox](#toolbox) · [LinkedIn](https://linkedin.com/in/manasroy01) · [LeetCode](https://www.leetcode.com/manasroy) · [Email](mailto:manroy2028@gmail.com)
-
-## Selected projects
-
-### [FinTrace](https://github.com/KnightFang36/FinTrace)
-
-Investigate synthetic financial transactions, follow transfers through an account graph, and export the evidence behind a case.
-
-### [VidMind](https://github.com/KnightFang36/VidMind)
-
-A Chrome extension that turns YouTube transcripts into notes and answers questions with timestamped citations.
-
-### [Stratum](https://github.com/KnightFang36/Stratum)
-
-A Go BitTorrent client with distributed peer discovery, concurrent downloads, and resumable transfers.
-
-<details>
-<summary>Explore the architecture</summary>
-
-- **FinTrace** uses NetworkX to build transaction graphs and DuckDB to store investigation state. [System architecture](https://github.com/KnightFang36/FinTrace#system-architecture)
-- **VidMind** combines keyword and semantic retrieval, reranks transcript segments, and streams answers. [Retrieval pipeline](https://github.com/KnightFang36/VidMind#rag-pipeline)
-- **Stratum** discovers peers through a Kademlia distributed hash table and verifies pieces before saving them. [Protocol and features](https://github.com/KnightFang36/Stratum#the-flex)
-
-</details>
+[Toolbox](#toolbox) · [LinkedIn](https://linkedin.com/in/manasroy01) · [LeetCode](https://www.leetcode.com/manasroy) · [Email](mailto:manroy2028@gmail.com)
 
 ## Toolbox
 
